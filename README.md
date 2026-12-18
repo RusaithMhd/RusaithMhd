@@ -15,21 +15,31 @@
 
 I'm **Muhammathu Rusaith**, a frontend developer and UI/UX designer based in Sri Lanka. I build responsive, business-focused digital products, bringing visual design and maintainable frontend architecture together.
 
-My work spans point-of-sale systems, business tools, interactive websites and database-backed applications. I focus on accessible interfaces, reusable components and practical workflows.
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/about-workflow.webp" />
+    <img src="./assets/about-workflow-motion.webp" alt="My focus: UI/UX design, frontend engineering and data integration, connected by a flowing violet pulse." width="100%" />
+  </picture>
+</p>
+
+<details>
+  <summary><strong>More about my work</strong></summary>
+  <p>My work spans point-of-sale systems, business tools, interactive websites and database-backed applications. I focus on accessible interfaces, reusable components and practical workflows.</p>
+</details>
 
 ## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/RusaithMhd/waffle-bay"><img src="./assets/projects/waffle-bay.webp" alt="Illustration of a restaurant POS touchscreen and a waffle." width="100%" /></a>
+      <a href="https://github.com/RusaithMhd/waffle-bay"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/waffle-bay.webp" /><img src="./assets/projects/waffle-bay-motion.webp" alt="Illustration of a restaurant POS touchscreen and a waffle." width="100%" /></picture></a>
       <h3>Waffle Bay POS</h3>
       <p>Restaurant point-of-sale and kitchen workflows.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
       <a href="https://github.com/RusaithMhd/waffle-bay">View repository →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/RusaithMhd/POS-Desktop-App"><img src="./assets/projects/triwyn-pos.webp" alt="Illustration of a desktop POS terminal and receipt printer." width="100%" /></a>
+      <a href="https://github.com/RusaithMhd/POS-Desktop-App"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/triwyn-pos.webp" /><img src="./assets/projects/triwyn-pos-motion.webp" alt="Illustration of a desktop POS terminal and receipt printer." width="100%" /></picture></a>
       <h3>TRIWYN POS</h3>
       <p>Desktop point-of-sale software for business operations.</p>
       <p><code>Next.js</code> <code>Electron</code> <code>TypeScript</code></p>
@@ -38,14 +48,14 @@ My work spans point-of-sale systems, business tools, interactive websites and da
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/RusaithMhd/304-card-game"><img src="./assets/projects/304-friends.webp" alt="Illustration of violet-backed playing cards." width="100%" /></a>
+      <a href="https://github.com/RusaithMhd/304-card-game"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/304-friends.webp" /><img src="./assets/projects/304-friends-motion.webp" alt="Illustration of violet-backed playing cards." width="100%" /></picture></a>
       <h3>304 Friends</h3>
       <p>Multiplayer-oriented digital card game.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
       <a href="https://github.com/RusaithMhd/304-card-game">View repository →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/RusaithMhd/Cold-room-duty-calculator"><img src="./assets/projects/coldco-calculator.webp" alt="Illustration of refrigeration equipment and a calculator." width="100%" /></a>
+      <a href="https://github.com/RusaithMhd/Cold-room-duty-calculator"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/coldco-calculator.webp" /><img src="./assets/projects/coldco-calculator-motion.webp" alt="Illustration of refrigeration equipment and a calculator." width="100%" /></picture></a>
       <h3>ColdCo Calculator</h3>
       <p>Business calculation tools and ERP integration.</p>
       <p><code>Next.js</code> <code>Prisma</code> <code>TypeScript</code></p>
@@ -54,14 +64,14 @@ My work spans point-of-sale systems, business tools, interactive websites and da
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/RusaithMhd/Sha-Cool-Ease"><img src="./assets/projects/sha-coolease.webp" alt="Illustration of commercial refrigeration machinery." width="100%" /></a>
+      <a href="https://github.com/RusaithMhd/Sha-Cool-Ease"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/sha-coolease.webp" /><img src="./assets/projects/sha-coolease-motion.webp" alt="Illustration of commercial refrigeration machinery." width="100%" /></picture></a>
       <h3>SHA CoolEase</h3>
       <p>Interactive corporate website for commercial refrigeration.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>GSAP</code></p>
       <a href="https://github.com/RusaithMhd/Sha-Cool-Ease">View repository →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/RusaithMhd/Portfolio"><img src="./assets/projects/portfolio.webp" alt="Illustration of a laptop displaying an abstract violet design." width="100%" /></a>
+      <a href="https://github.com/RusaithMhd/Portfolio"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/portfolio.webp" /><img src="./assets/projects/portfolio-motion.webp" alt="Illustration of a laptop displaying an abstract violet design." width="100%" /></picture></a>
       <h3>Personal portfolio</h3>
       <p>An interactive collection of design and frontend development work.</p>
       <p><code>React</code> <code>Vite</code> <code>Three.js</code></p>
