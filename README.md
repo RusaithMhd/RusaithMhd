@@ -92,7 +92,10 @@ My work spans point-of-sale systems, business tools, interactive websites and da
 
 <p align="center">
   <a href="https://github.com/RusaithMhd#js-contribution-activity-description">
-    <img src="./assets/public-activity-2026.png" alt="2026 public project commit snapshot, January 1 to December 18: 146 authored commits across 8 public repositories and 23 active coding days. Purple heatmap shows daily commit counts." width="100%" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/public-activity-2026.png" />
+      <img src="./assets/public-activity-particles.webp" alt="2026 public project commit snapshot, January 1 to December 18: 146 authored commits across 8 public repositories and 23 active coding days. Purple heatmap shows daily commit counts." width="100%" />
+    </picture>
   </a>
 </p>
 
