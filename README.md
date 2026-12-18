@@ -88,6 +88,16 @@ My work spans point-of-sale systems, business tools, interactive websites and da
 - **Build maintainably:** typed application code and reusable components.
 - **Solve real problems:** reliable workflows, database integration and practical business tools.
 
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/RusaithMhd#js-contribution-activity-description">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=RusaithMhd&amp;bg_color=140B1C&amp;color=E9D5FF&amp;title_color=FFFFFF&amp;line=C084FC&amp;point=F3E8FF&amp;area=true&amp;area_color=6D2887&amp;hide_border=false&amp;border_color=341539&amp;radius=12&amp;custom_title=Recent%20GitHub%20Activity&amp;days=31&amp;height=300&amp;grid=false" alt="Recent public GitHub contribution activity for RusaithMhd over the last 31 days" width="100%" />
+  </a>
+</p>
+
+[View my full contribution history](https://github.com/RusaithMhd#js-contribution-activity-description) · [Browse repositories](https://github.com/RusaithMhd?tab=repositories)
+
 ## Let's connect
 
 Interested in building thoughtful web applications and digital products together?
