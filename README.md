@@ -22,44 +22,50 @@ My work spans point-of-sale systems, business tools, interactive websites and da
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/RusaithMhd/waffle-bay">Waffle Bay POS</a></h3>
-      Restaurant point-of-sale and kitchen workflows.
+      <a href="https://github.com/RusaithMhd/waffle-bay"><img src="./assets/projects/waffle-bay.webp" alt="Illustration of a restaurant POS touchscreen and a waffle." width="100%" /></a>
+      <h3>Waffle Bay POS</h3>
+      <p>Restaurant point-of-sale and kitchen workflows.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
-      <a href="https://github.com/RusaithMhd/waffle-bay">Explore repository →</a>
+      <a href="https://github.com/RusaithMhd/waffle-bay">View repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/RusaithMhd/POS-Desktop-App">TRIWYN POS</a></h3>
-      Desktop point-of-sale software for business operations.
+      <a href="https://github.com/RusaithMhd/POS-Desktop-App"><img src="./assets/projects/triwyn-pos.webp" alt="Illustration of a desktop POS terminal and receipt printer." width="100%" /></a>
+      <h3>TRIWYN POS</h3>
+      <p>Desktop point-of-sale software for business operations.</p>
       <p><code>Next.js</code> <code>Electron</code> <code>TypeScript</code></p>
-      <a href="https://github.com/RusaithMhd/POS-Desktop-App">Explore repository →</a>
+      <a href="https://github.com/RusaithMhd/POS-Desktop-App">View repository →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/RusaithMhd/304-card-game">304 Friends</a></h3>
-      Multiplayer-oriented digital card game.
+      <a href="https://github.com/RusaithMhd/304-card-game"><img src="./assets/projects/304-friends.webp" alt="Illustration of violet-backed playing cards." width="100%" /></a>
+      <h3>304 Friends</h3>
+      <p>Multiplayer-oriented digital card game.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
-      <a href="https://github.com/RusaithMhd/304-card-game">Explore repository →</a>
+      <a href="https://github.com/RusaithMhd/304-card-game">View repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/RusaithMhd/Cold-room-duty-calculator">ColdCo Calculator</a></h3>
-      Business calculation tools and ERP integration.
+      <a href="https://github.com/RusaithMhd/Cold-room-duty-calculator"><img src="./assets/projects/coldco-calculator.webp" alt="Illustration of refrigeration equipment and a calculator." width="100%" /></a>
+      <h3>ColdCo Calculator</h3>
+      <p>Business calculation tools and ERP integration.</p>
       <p><code>Next.js</code> <code>Prisma</code> <code>TypeScript</code></p>
-      <a href="https://github.com/RusaithMhd/Cold-room-duty-calculator">Explore repository →</a>
+      <a href="https://github.com/RusaithMhd/Cold-room-duty-calculator">View repository →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/RusaithMhd/Sha-Cool-Ease">SHA CoolEase</a></h3>
-      Interactive corporate website for commercial refrigeration.
+      <a href="https://github.com/RusaithMhd/Sha-Cool-Ease"><img src="./assets/projects/sha-coolease.webp" alt="Illustration of commercial refrigeration machinery." width="100%" /></a>
+      <h3>SHA CoolEase</h3>
+      <p>Interactive corporate website for commercial refrigeration.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>GSAP</code></p>
-      <a href="https://github.com/RusaithMhd/Sha-Cool-Ease">Explore repository →</a>
+      <a href="https://github.com/RusaithMhd/Sha-Cool-Ease">View repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://rusaith.com/">Personal portfolio</a></h3>
-      A collection of my development and design work.
-      <p><code>Frontend</code> <code>UI/UX</code> <code>Web design</code></p>
-      <a href="https://rusaith.com/">Visit portfolio →</a>
+      <a href="https://github.com/RusaithMhd/Portfolio"><img src="./assets/projects/portfolio.webp" alt="Illustration of a laptop displaying an abstract violet design." width="100%" /></a>
+      <h3>Personal portfolio</h3>
+      <p>An interactive collection of design and frontend development work.</p>
+      <p><code>React</code> <code>Vite</code> <code>Three.js</code></p>
+      <a href="https://github.com/RusaithMhd/Portfolio">View repository →</a> &nbsp; · &nbsp; <a href="https://rusaith.com/">Visit portfolio →</a>
     </td>
   </tr>
 </table>
