@@ -13,7 +13,13 @@
 
 ## About me
 
-I'm **Muhammathu Rusaith**, a frontend developer and UI/UX designer based in Sri Lanka. I build responsive, business-focused digital products, bringing visual design and maintainable frontend architecture together.
+### Where design meets engineering.
+
+I'm **Muhammathu Rusaith**, a frontend developer and UI/UX designer based in Sri Lanka, turning complex ideas into intuitive digital experiences.
+
+I combine creative design, modern frontend engineering and practical problem-solving to build responsive websites, interactive applications and business software.
+
+**Design with intention. Build with precision. Create with impact.**
 
 <p align="center">
   <picture>
