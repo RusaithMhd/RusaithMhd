@@ -13,7 +13,9 @@
 
 ## About me
 
-### Where design meets engineering.
+<p align="center">
+  <img src="./assets/about-intro-purple.svg" alt="Where design meets engineering. Creative thinking, clean code and meaningful experiences." width="100%" />
+</p>
 
 I'm **Muhammathu Rusaith**, a frontend developer and UI/UX designer based in Sri Lanka, turning complex ideas into intuitive digital experiences.
 
