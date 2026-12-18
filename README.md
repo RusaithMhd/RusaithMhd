@@ -144,18 +144,36 @@ I'm **Muhammathu Rusaith**, a frontend developer and UI/UX designer based in Sri
 <p align="center">
   <a href="https://github.com/RusaithMhd#js-contribution-activity-description">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/public-activity-2026.png" />
-      <img src="./assets/public-activity-particles.webp" alt="2026 public project commit snapshot, January 1 to December 18: 146 authored commits across 8 public repositories and 23 active coding days. Purple heatmap shows daily commit counts." width="100%" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer/coding-activity.webp" />
+      <img src="./assets/footer/coding-activity-motion.webp" alt="2026 public project activity: 146 authored commits, 23 active coding days and 8 public repositories with commits. Calendar heatmap split into two half-year rows." width="100%" />
     </picture>
   </a>
 </p>
 
-<sub>Snapshot as of 18 December 2026 (UTC): unique commits authored by RusaithMhd on the default branches of 17 accessible public project repositories, including 5 empty repositories; excludes the profile README repository. This is not GitHub's complete contribution total.</sub>
+*Public-project commit snapshot · 18 Dec 2026 (UTC).*
 
-[View live contribution history](https://github.com/RusaithMhd#js-contribution-activity-description) · [Browse repositories](https://github.com/RusaithMhd?tab=repositories)
+<details>
+  <summary>How activity is measured</summary>
+  <p>Unique commits authored by RusaithMhd on default branches of 17 accessible public project repositories, including 5 empty repositories. Excludes this profile README repository and is not GitHub's complete contribution total.</p>
+</details>
+
+<p align="center">
+  <a href="https://github.com/RusaithMhd#js-contribution-activity-description"><strong>View contribution history</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/RusaithMhd?tab=repositories"><strong>Browse repositories</strong></a>
+</p>
 
 ## Let's connect
 
-Interested in building thoughtful web applications and digital products together?
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer/connect-banner.webp" />
+    <img src="./assets/footer/connect-banner-motion.webp" alt="Let's build something meaningful. Thoughtful interfaces and practical digital products." width="100%" />
+  </picture>
+</p>
 
-[Portfolio](https://rusaith.com/) · [LinkedIn](https://www.linkedin.com/in/muhammathu-rusaith-65004131b/) · [Email](mailto:rusaithoff72@gmail.com)
+<p align="center">
+  <a href="https://rusaith.com/"><img src="./assets/footer/portfolio.webp" alt="Visit my portfolio" width="172" /></a>
+  <a href="https://www.linkedin.com/in/muhammathu-rusaith-65004131b/"><img src="./assets/footer/linkedin.webp" alt="Connect on LinkedIn" width="172" /></a>
+  <a href="mailto:rusaithoff72@gmail.com"><img src="./assets/footer/email.webp" alt="Send me an email" width="172" /></a>
+</p>
