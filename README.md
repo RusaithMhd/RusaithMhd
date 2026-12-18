@@ -100,9 +100,44 @@ I'm **Muhammathu Rusaith**, a frontend developer and UI/UX designer based in Sri
 
 ## Engineering approach
 
-- **Design with purpose:** responsive, accessible user interfaces and clear visual hierarchy.
-- **Build maintainably:** typed application code and reusable components.
-- **Solve real problems:** reliable workflows, database integration and practical business tools.
+<table>
+  <tr>
+    <td width="120" valign="middle">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/engineering/design-purpose.webp" />
+        <img src="./assets/engineering/design-purpose-motion.webp" alt="Illustration of responsive interface windows and a moving cursor." width="104" height="104" />
+      </picture>
+    </td>
+    <td valign="middle">
+      <h3>Design with purpose</h3>
+      <p>Responsive, accessible interfaces with clear visual hierarchy and thoughtful interactions.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" valign="middle">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/engineering/maintainable-engineering.webp" />
+        <img src="./assets/engineering/maintainable-engineering-motion.webp" alt="Illustration of code brackets and connected reusable components." width="104" height="104" />
+      </picture>
+    </td>
+    <td valign="middle">
+      <h3>Build maintainably</h3>
+      <p>Strongly typed code, reusable components and clear separation of concerns.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" valign="middle">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/engineering/practical-impact.webp" />
+        <img src="./assets/engineering/practical-impact-motion.webp" alt="Illustration of connected database and workflow nodes." width="104" height="104" />
+      </picture>
+    </td>
+    <td valign="middle">
+      <h3>Solve real problems</h3>
+      <p>Reliable business workflows, database integration and practical tools built around real user needs.</p>
+    </td>
+  </tr>
+</table>
 
 ## GitHub activity
 
