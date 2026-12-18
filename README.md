@@ -92,11 +92,13 @@ My work spans point-of-sale systems, business tools, interactive websites and da
 
 <p align="center">
   <a href="https://github.com/RusaithMhd#js-contribution-activity-description">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=RusaithMhd&amp;bg_color=140B1C&amp;color=E9D5FF&amp;title_color=FFFFFF&amp;line=C084FC&amp;point=F3E8FF&amp;area=true&amp;area_color=6D2887&amp;hide_border=false&amp;border_color=341539&amp;radius=12&amp;custom_title=Recent%20GitHub%20Activity&amp;days=31&amp;height=300&amp;grid=false" alt="Recent public GitHub contribution activity for RusaithMhd over the last 31 days" width="100%" />
+    <img src="./assets/public-activity-2026.png" alt="2026 public project commit snapshot, January 1 to December 18: 146 authored commits across 8 public repositories and 23 active coding days. Purple heatmap shows daily commit counts." width="100%" />
   </a>
 </p>
 
-[View my full contribution history](https://github.com/RusaithMhd#js-contribution-activity-description) · [Browse repositories](https://github.com/RusaithMhd?tab=repositories)
+<sub>Snapshot as of 18 December 2026 (UTC): unique commits authored by RusaithMhd on the default branches of 17 accessible public project repositories, including 5 empty repositories; excludes the profile README repository. This is not GitHub's complete contribution total.</sub>
+
+[View live contribution history](https://github.com/RusaithMhd#js-contribution-activity-description) · [Browse repositories](https://github.com/RusaithMhd?tab=repositories)
 
 ## Let's connect
 
