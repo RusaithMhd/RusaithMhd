@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/profile-banner.webp" alt="Hi, I'm Rusaith — Frontend Developer &amp; UI/UX Designer. React, Next.js, TypeScript and Supabase." width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.webp" />
+    <img src="./assets/profile-banner-motion.webp" alt="Hi, I'm Rusaith — Frontend Developer &amp; UI/UX Designer. React, Next.js, TypeScript and Supabase." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
