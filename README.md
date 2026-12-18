@@ -1,31 +1,92 @@
-# Hi, I'm Muhammathu Rusaith
+<p align="center">
+  <img src="./assets/profile-banner.webp" alt="Hi, I'm Rusaith — Frontend Developer &amp; UI/UX Designer. React, Next.js, TypeScript and Supabase." width="100%" />
+</p>
 
-**Frontend Developer · UI/UX Designer**
+<p align="center">
+  <a href="https://rusaith.com/"><img src="https://img.shields.io/badge/Portfolio-341539?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FFFFFF" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/muhammathu-rusaith-65004131b/"><img src="https://img.shields.io/badge/LinkedIn-341539?style=for-the-badge&amp;logoColor=FFFFFF" alt="LinkedIn" /></a>
+  <a href="mailto:rusaithoff72@gmail.com"><img src="https://img.shields.io/badge/Email-341539?style=for-the-badge&amp;logo=gmail&amp;logoColor=FFFFFF" alt="Email" /></a>
+</p>
 
-I build business-focused web applications and interfaces using React, Next.js, TypeScript and Supabase. I combine visual design with maintainable frontend architecture and practical business workflows.
+## About me
 
-[Portfolio](https://rusaith.com/) · [LinkedIn](https://www.linkedin.com/in/muhammathu-rusaith-65004131b/) · [Email](mailto:rusaithoff72@gmail.com)
+I'm **Muhammathu Rusaith**, a frontend developer and UI/UX designer based in Sri Lanka. I build responsive, business-focused digital products, bringing visual design and maintainable frontend architecture together.
 
-## Selected work
+My work spans point-of-sale systems, business tools, interactive websites and database-backed applications. I focus on accessible interfaces, reusable components and practical workflows.
 
-| Project | Focus | Technology |
-| --- | --- | --- |
-| [Waffle Bay POS](https://github.com/RusaithMhd/waffle-bay) | Restaurant point-of-sale and kitchen workflows | Next.js, TypeScript, Supabase |
-| [TRIWYN POS](https://github.com/RusaithMhd/POS-Desktop-App) | Desktop point-of-sale software | Next.js, Electron, TypeScript |
-| [304 Friends](https://github.com/RusaithMhd/304-card-game) | Multiplayer-oriented card game | Next.js, TypeScript, Supabase |
-| [ColdCo Calculator](https://github.com/RusaithMhd/Cold-room-duty-calculator) | Business calculation and ERP integration | Next.js, Prisma, TypeScript |
-| [SHA CoolEase](https://github.com/RusaithMhd/Sha-Cool-Ease) | Interactive corporate website | Next.js, TypeScript, GSAP |
+## Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RusaithMhd/waffle-bay">Waffle Bay POS</a></h3>
+      Restaurant point-of-sale and kitchen workflows.
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
+      <a href="https://github.com/RusaithMhd/waffle-bay">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RusaithMhd/POS-Desktop-App">TRIWYN POS</a></h3>
+      Desktop point-of-sale software for business operations.
+      <p><code>Next.js</code> <code>Electron</code> <code>TypeScript</code></p>
+      <a href="https://github.com/RusaithMhd/POS-Desktop-App">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RusaithMhd/304-card-game">304 Friends</a></h3>
+      Multiplayer-oriented digital card game.
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
+      <a href="https://github.com/RusaithMhd/304-card-game">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RusaithMhd/Cold-room-duty-calculator">ColdCo Calculator</a></h3>
+      Business calculation tools and ERP integration.
+      <p><code>Next.js</code> <code>Prisma</code> <code>TypeScript</code></p>
+      <a href="https://github.com/RusaithMhd/Cold-room-duty-calculator">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RusaithMhd/Sha-Cool-Ease">SHA CoolEase</a></h3>
+      Interactive corporate website for commercial refrigeration.
+      <p><code>Next.js</code> <code>TypeScript</code> <code>GSAP</code></p>
+      <a href="https://github.com/RusaithMhd/Sha-Cool-Ease">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://rusaith.com/">Personal portfolio</a></h3>
+      A collection of my development and design work.
+      <p><code>Frontend</code> <code>UI/UX</code> <code>Web design</code></p>
+      <a href="https://rusaith.com/">Visit portfolio →</a>
+    </td>
+  </tr>
+</table>
 
 ## Technical toolkit
 
-**Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS  
-**Data and integrations:** Supabase, PostgreSQL, REST APIs, Odoo  
-**UI and motion:** Figma, shadcn/ui, GSAP, Framer Motion, Three.js  
-**Development:** Git, GitHub, Vercel
+**Frontend engineering**
 
-## What I care about
+![React](https://img.shields.io/badge/React-341539?style=for-the-badge&logo=react&logoColor=E9D5FF) ![Next.js](https://img.shields.io/badge/Next.js-341539?style=for-the-badge&logo=nextdotjs&logoColor=E9D5FF) ![TypeScript](https://img.shields.io/badge/TypeScript-341539?style=for-the-badge&logo=typescript&logoColor=E9D5FF) ![JavaScript](https://img.shields.io/badge/JavaScript-341539?style=for-the-badge&logo=javascript&logoColor=E9D5FF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-341539?style=for-the-badge&logo=tailwindcss&logoColor=E9D5FF)
 
-- Clear, responsive interfaces and reusable components
-- Typed, maintainable application code
-- Accessible interaction and reliable user workflows
-- Practical integrations that solve real business problems
+**Backend & integrations**
+
+![Supabase](https://img.shields.io/badge/Supabase-341539?style=for-the-badge&logo=supabase&logoColor=E9D5FF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-341539?style=for-the-badge&logo=postgresql&logoColor=E9D5FF) ![REST APIs](https://img.shields.io/badge/REST%20APIs-341539?style=for-the-badge) ![Odoo](https://img.shields.io/badge/Odoo-341539?style=for-the-badge&logo=odoo&logoColor=E9D5FF)
+
+**Design & interaction**
+
+![Figma](https://img.shields.io/badge/Figma-341539?style=for-the-badge&logo=figma&logoColor=E9D5FF) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-341539?style=for-the-badge&logo=shadcnui&logoColor=E9D5FF) ![GSAP](https://img.shields.io/badge/GSAP-341539?style=for-the-badge&logo=gsap&logoColor=E9D5FF) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-341539?style=for-the-badge&logo=framer&logoColor=E9D5FF) ![Three.js](https://img.shields.io/badge/Three.js-341539?style=for-the-badge&logo=threedotjs&logoColor=E9D5FF)
+
+**Development & deployment**
+
+![Git](https://img.shields.io/badge/Git-341539?style=for-the-badge&logo=git&logoColor=E9D5FF) ![GitHub](https://img.shields.io/badge/GitHub-341539?style=for-the-badge&logo=github&logoColor=E9D5FF) ![Vercel](https://img.shields.io/badge/Vercel-341539?style=for-the-badge&logo=vercel&logoColor=E9D5FF)
+
+## Engineering approach
+
+- **Design with purpose:** responsive, accessible user interfaces and clear visual hierarchy.
+- **Build maintainably:** typed application code and reusable components.
+- **Solve real problems:** reliable workflows, database integration and practical business tools.
+
+## Let's connect
+
+Interested in building thoughtful web applications and digital products together?
+
+[Portfolio](https://rusaith.com/) · [LinkedIn](https://www.linkedin.com/in/muhammathu-rusaith-65004131b/) · [Email](mailto:rusaithoff72@gmail.com)
